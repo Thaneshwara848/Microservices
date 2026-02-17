@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="D:\BlueYounderFull stack\BYR\spring-boot-docker-hello-world"/>
+			<item value="C:\Users\THANESH\Downloads\spring-boot-security-jwt"/>
+			<item value="D:\BlueYounderFull stack\spring-boot-security-basic"/>
+			<item value="C:\Users\THANESH\OneDrive\Desktop\EYY\EY2\FullStackJavaWithAngular\FSD"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

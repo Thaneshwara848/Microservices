@@ -1,0 +1,24 @@
+http://localhost:8060/helloworld/api/v1/greet/hello
+
+
+• Introduction to Docker
+• Docker Architecture
+• Virtual Machines vs Containers
+•
+1) Install the docker 
+
+2 ) create a docket hub account and login into the account 
+Docker Setup and Configuration
+Components
+    o Docker Engine
+    o Docker Registry
+    o Docker Compose
+    o Docker File, Images"
+• Create Docker File for Spring Boot application
+
+	create a docket hub account and login into the account 
+		* cmd to create a docker continer 
+		* CMD to  Build Docker image
+		* cmd to push to docker hub 
+
+
